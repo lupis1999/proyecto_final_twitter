@@ -1,0 +1,1293 @@
+:root {
+  --primary: #1d9bf0;
+  --primary-hover: #1689d8;
+  --primary-light: #e8f5fd;
+
+  --text: #0f1419;
+  --text-secondary: #536471;
+  --text-light: #8899a6;
+
+  --background: #f5f8fa;
+  --white: #ffffff;
+
+  --border: #eff3f4;
+  --border-dark: #cfd9de;
+
+  --danger: #f4212e;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  color: var(--text);
+  background: var(--background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background: var(--background);
+  color: var(--text);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--text);
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+}
+
+/* =========================
+   LOGIN / REGISTER
+========================= */
+
+.auth-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      #dff3ff,
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #f5f8fa,
+      #eaf3f8
+    );
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+
+  padding: 40px;
+
+  background: var(--white);
+
+  border: 1px solid var(--border-dark);
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.auth-logo {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 30px;
+  font-weight: 900;
+
+  box-shadow:
+    0 5px 15px rgba(29, 155, 240, 0.35);
+}
+
+.auth-card h1 {
+  text-align: center;
+
+  margin-bottom: 30px;
+
+  font-size: 30px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.auth-card input {
+  width: 100%;
+
+  padding: 15px 16px;
+
+  border: 1px solid var(--border-dark);
+
+  border-radius: 12px;
+
+  outline: none;
+
+  background: white;
+
+  font-size: 16px;
+
+  color: var(--text);
+
+  transition: 0.2s;
+}
+
+.auth-card input:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(29, 155, 240, 0.15);
+}
+
+.auth-card button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 800;
+
+  transition: 0.2s;
+}
+
+.auth-card button:hover {
+  background: var(--primary-hover);
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 15px rgba(29, 155, 240, 0.25);
+}
+
+.auth-footer {
+  margin-top: 25px;
+
+  text-align: center;
+
+  color: var(--text-secondary);
+
+  font-size: 15px;
+}
+
+/* =========================
+   MENSAJES DE ERROR
+========================= */
+
+.error {
+  margin-bottom: 18px;
+
+  padding: 12px 15px;
+
+  border-radius: 10px;
+
+  border: 1px solid #f5b5ba;
+
+  background: #fff0f1;
+
+  color: var(--danger);
+
+  font-size: 14px;
+
+  text-align: center;
+}
+
+/* =========================
+   HOME
+========================= */
+
+.twitter-container {
+  width: 100%;
+
+  max-width: 1100px;
+
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    230px
+    minmax(400px, 600px)
+    270px;
+
+  background: white;
+
+  border-left: 1px solid var(--border);
+
+  border-right: 1px solid var(--border);
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  padding: 20px;
+
+  border-right: 1px solid var(--border);
+
+  background: white;
+
+  position: sticky;
+
+  top: 0;
+
+  height: 100vh;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+
+  margin-bottom: 30px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 25px;
+
+  font-weight: 900;
+}
+
+.nav-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  width: 100%;
+
+  padding: 13px 16px;
+
+  margin-bottom: 5px;
+
+  border-radius: 999px;
+
+  color: var(--text);
+
+  font-size: 17px;
+
+  font-weight: 600;
+}
+
+.nav-item:hover {
+  background: var(--primary-light);
+
+  color: var(--primary);
+
+  text-decoration: none;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.main-content {
+  min-width: 0;
+
+  background: white;
+
+  border-right: 1px solid var(--border);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  position: sticky;
+
+  top: 0;
+
+  z-index: 5;
+
+  padding: 18px 20px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid var(--border);
+}
+
+/* =========================
+   COMPOSITOR
+========================= */
+
+.tweet-composer {
+  padding: 20px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.tweet-composer textarea {
+  width: 100%;
+
+  min-height: 90px;
+
+  padding: 15px;
+
+  border: 1px solid var(--border-dark);
+
+  border-radius: 14px;
+
+  outline: none;
+
+  resize: none;
+
+  font-size: 18px;
+
+  color: var(--text);
+
+  transition: 0.2s;
+}
+
+.tweet-composer textarea:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(29, 155, 240, 0.12);
+}
+
+.tweet-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  margin-top: 12px;
+}
+
+.tweet-actions button {
+  padding: 10px 22px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-weight: 800;
+}
+
+.tweet-actions button:hover {
+  background: var(--primary-hover);
+}
+
+/* =========================
+   TWEET
+========================= */
+
+.tweet {
+  padding: 20px;
+
+  border-bottom: 1px solid var(--border);
+
+  transition: background 0.2s;
+}
+
+.tweet:hover {
+  background: #f7f9f9;
+}
+
+.tweet-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1d9bf0,
+      #7856ff
+    );
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: 800;
+}
+
+.tweet-user {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.username {
+  font-weight: 800;
+}
+
+.handle {
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+.tweet-content {
+  margin-top: 12px;
+
+  margin-left: 58px;
+
+  font-size: 16px;
+
+  line-height: 1.5;
+}
+
+/* =========================
+   BOTON LOGOUT
+========================= */
+
+.logout-button {
+  width: 100%;
+
+  margin-top: 25px;
+
+  padding: 12px;
+
+  border: 1px solid #f3b5ba;
+
+  border-radius: 999px;
+
+  background: white;
+
+  color: var(--danger);
+
+  font-weight: 700;
+}
+
+.logout-button:hover {
+  background: #fff0f1;
+
+  box-shadow: none;
+}
+
+/* =========================
+   SIDEBAR DERECHO
+========================= */
+
+.right-sidebar {
+  padding: 20px;
+
+  background: white;
+}
+
+.search-box {
+  padding: 12px 16px;
+
+  background: var(--background);
+
+  border-radius: 999px;
+
+  border: 1px solid transparent;
+}
+
+.search-box:focus-within {
+  background: white;
+
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px rgba(29, 155, 240, 0.1);
+}
+
+.search-box input {
+  width: 100%;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+}
+
+/* =========================
+   PANEL DERECHO
+========================= */
+
+.panel {
+  margin-top: 20px;
+
+  padding: 20px;
+
+  background: var(--background);
+
+  border-radius: 18px;
+}
+
+.panel h2 {
+  margin-bottom: 15px;
+
+  font-size: 20px;
+}
+
+/* =========================
+   PERFIL
+========================= */
+
+.profile-card {
+  padding: 25px;
+
+  text-align: center;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1d9bf0,
+      #7856ff
+    );
+
+  color: white;
+
+  font-size: 30px;
+
+  font-weight: 800;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+  .twitter-container {
+    grid-template-columns:
+      80px
+      minmax(400px, 1fr);
+  }
+
+  .sidebar {
+    padding: 15px 10px;
+  }
+
+  .nav-item {
+    justify-content: center;
+
+    font-size: 0;
+  }
+
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .twitter-container {
+    display: block;
+
+    border: none;
+  }
+
+  .sidebar {
+    position: fixed;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 60px;
+
+    padding: 5px;
+
+    z-index: 100;
+
+    border-top: 1px solid var(--border);
+
+    border-right: none;
+  }
+
+  .sidebar nav {
+    display: flex;
+
+    justify-content: space-around;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .nav-item {
+    width: 50px;
+
+    height: 50px;
+
+    margin: 0;
+
+    padding: 0;
+  }
+
+  .main-content {
+    padding-bottom: 65px;
+
+    border: none;
+  }
+
+  .auth-page {
+    padding: 15px;
+  }
+
+  .auth-card {
+    padding: 28px 22px;
+
+    border-radius: 18px;
+  }
+
+  .auth-card h1 {
+    font-size: 26px;
+  }
+}
+/* =========================
+   FORMULARIO DE TWEET
+========================= */
+
+.tweet-composer-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 15px;
+
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.tweet-composer-header .avatar {
+  width: 42px;
+  height: 42px;
+
+  font-size: 16px;
+}
+
+.tweet-footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-top: 10px;
+}
+
+.character-count {
+  color: var(--text-secondary);
+
+  font-size: 13px;
+}
+
+.tweet-footer button {
+  padding: 10px 22px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-weight: 800;
+
+  transition: 0.2s;
+}
+
+.tweet-footer button:hover {
+  background: var(--primary-hover);
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   LISTA DE TWEETS
+========================= */
+
+.tweets-list {
+  width: 100%;
+}
+
+
+/* =========================
+   FECHA DEL TWEET
+========================= */
+
+.tweet-date {
+  margin-left: 58px;
+
+  margin-top: 10px;
+
+  color: var(--text-light);
+
+  font-size: 13px;
+}
+
+
+/* =========================
+   SIN TWEETS
+========================= */
+
+.empty-tweets {
+  padding: 50px 25px;
+
+  text-align: center;
+
+  color: var(--text-secondary);
+
+  border-bottom: 1px solid var(--border);
+}
+
+.empty-tweets h2 {
+  margin-bottom: 8px;
+
+  font-size: 20px;
+}
+
+.empty-tweets p {
+  font-size: 15px;
+}
+
+
+/* =================================
+   NAVEGACIÓN
+================================= */
+
+.nav-item {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nav-item.active {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+
+/* =================================
+   ACCIONES DE TWEET
+================================= */
+
+.tweet-actions-bar {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  max-width: 500px;
+
+  margin-top: 15px;
+
+  margin-left: 58px;
+}
+
+.tweet-action {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 8px 12px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: transparent;
+
+  color: var(--text-secondary);
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.tweet-action:hover {
+  background: var(--primary-light);
+
+  color: var(--primary);
+
+  box-shadow: none;
+
+  transform: none;
+}
+
+.tweet-action.liked {
+  color: #f91880;
+}
+
+.tweet-action.delete {
+  color: var(--danger);
+}
+
+.tweet-action.delete:hover {
+  background: #fff0f1;
+
+  color: var(--danger);
+}
+
+
+/* =================================
+   COMENTARIOS
+================================= */
+
+.comments {
+  margin-left: 58px;
+
+  margin-top: 15px;
+
+  padding-left: 15px;
+
+  border-left: 2px solid var(--border);
+}
+
+.comment {
+  display: flex;
+
+  gap: 10px;
+
+  padding: 10px 0;
+}
+
+.comment-avatar {
+  width: 32px;
+  height: 32px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 800;
+}
+
+.comment-body {
+  min-width: 0;
+}
+
+.comment-body strong {
+  font-size: 14px;
+}
+
+.comment-body p {
+  margin-top: 3px;
+
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   FORMULARIO DE COMENTARIO
+================================= */
+
+.comment-form {
+  display: flex;
+
+  gap: 8px;
+
+  margin-top: 12px;
+
+  margin-left: 58px;
+}
+
+.comment-form input {
+  min-width: 0;
+
+  flex: 1;
+
+  padding: 9px 13px;
+
+  border: 1px solid var(--border-dark);
+
+  border-radius: 999px;
+
+  outline: none;
+
+  background: white;
+}
+
+.comment-form input:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 2px
+    rgba(29, 155, 240, 0.1);
+}
+
+.comment-form button {
+  padding: 9px 15px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+.comment-form button:hover {
+  background: var(--primary-hover);
+
+  box-shadow: none;
+}
+
+
+/* =================================
+   EXPLORAR
+================================= */
+
+.explore-search {
+  padding: 20px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.explore-search input {
+  width: 100%;
+
+  padding: 14px 18px;
+
+  border: 1px solid var(--border-dark);
+
+  border-radius: 999px;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+.explore-search input:focus {
+  border-color: var(--primary);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(29, 155, 240, 0.12);
+}
+
+
+/* =================================
+   PAGINAS
+================================= */
+
+.page-box {
+  padding: 20px;
+}
+
+.notification {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 18px;
+
+  margin-bottom: 10px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 14px;
+
+  background: white;
+
+  font-size: 18px;
+}
+
+.notification span {
+  font-size: 15px;
+
+  color: var(--text-secondary);
+}
+
+
+/* =================================
+   MENSAJES
+================================= */
+
+.messages-page {
+  padding: 10px 0;
+}
+
+.message-user {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 18px 20px;
+
+  border-bottom: 1px solid var(--border);
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.message-user:hover {
+  background: #f7f9f9;
+}
+
+.message-user p {
+  margin-top: 5px;
+
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+
+/* =================================
+   PERFIL GRANDE
+================================= */
+
+.profile-large {
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-cover {
+  height: 150px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1d9bf0,
+      #7856ff
+    );
+}
+
+.profile-info {
+  position: relative;
+
+  padding: 20px;
+}
+
+.profile-avatar.large {
+  width: 90px;
+  height: 90px;
+
+  margin-top: -65px;
+
+  border: 5px solid white;
+
+  font-size: 32px;
+}
+
+.profile-info h2 {
+  margin-top: 10px;
+}
+
+.profile-info p {
+  color: var(--text-secondary);
+}
+
+.profile-email {
+  margin-top: 5px;
+
+  font-size: 14px;
+}
+
+.profile-stats {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 15px;
+}
+
+.profile-stats span {
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+.profile-tweets {
+  padding-top: 20px;
+}
+
+.profile-tweets > h2 {
+  padding: 0 20px 15px;
+
+  font-size: 20px;
+}
+
+
+/* =================================
+   RESPONSIVE COMENTARIOS
+================================= */
+
+@media (max-width: 650px) {
+
+  .tweet-actions-bar {
+    margin-left: 0;
+  }
+
+  .tweet-content {
+    margin-left: 0;
+  }
+
+  .tweet-date {
+    margin-left: 0;
+  }
+
+  .comments {
+    margin-left: 0;
+  }
+
+  .comment-form {
+    margin-left: 0;
+
+    flex-direction: column;
+  }
+
+  .comment-form button {
+    align-self: flex-end;
+  }
+
+}
